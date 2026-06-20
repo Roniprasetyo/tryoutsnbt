@@ -30,3 +30,14 @@ user_guide_src/cilexer/pycilexer.egg-info/*
 *.sublime-project
 /tests/tests/
 /tests/results/
+
+# Local and generated files
+application/cache/*
+!application/cache/index.html
+application/logs/*
+!application/logs/index.html
+uploads/*
+assets/uploads/*
+application/config/midtrans.php
+.env
+_backup_config_*
